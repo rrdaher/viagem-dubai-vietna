@@ -46,8 +46,11 @@ body[data-pais=ae] .stage .ov.b{background:linear-gradient(transparent,rgba(17,2
 body[data-pais=ae] .stage .ov.t{color:#fff}
 .stage h1{font-size:clamp(30px,8.5vw,44px)}
 .kick{font-weight:700;font-size:14px;opacity:.85}
-.nav3{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.75);font-size:22px;font-weight:700;color:#14213d;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-.nav3.l{left:10px}.nav3.r{right:10px}.nav3:disabled{opacity:.3}
+.stage .ov{z-index:1}
+.dnav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.dnav button{min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:15px;white-space:nowrap}
+.dnav button:first-child{text-align:left;padding-left:16px}.dnav button:last-child{text-align:right;padding-right:16px}
+.dnav button:disabled{opacity:.35}
 .hint{position:absolute;right:14px;top:16px;font-size:12px;background:rgba(255,255,255,.7);color:#14213d;border-radius:99px;padding:4px 10px}
 .banner{background:var(--acc);color:#fff;border-radius:20px;padding:16px 18px;margin:8px 0 12px;display:flex;align-items:center;gap:14px}
 body[data-pais=ae] .banner{color:#1b1b2f}
@@ -199,9 +202,11 @@ function renderHoje() {
   ${pre}
   <div class="stage" id="stage" style="background:linear-gradient(${sky[0]},${sky[1]})">
     <div class="ov t"><div class="kick">Dia ${sel + 1} de ${DIAS.length} · ${SEMF[dd.getDay()]}, ${dd.getDate()} ${MES[dd.getMonth()]}</div></div>
-    <button class="nav3 l" id="prev" aria-label="Dia anterior" ${sel === 0 ? 'disabled' : ''}>‹</button>
-    <button class="nav3 r" id="next" aria-label="Próximo dia" ${sel === DIAS.length - 1 ? 'disabled' : ''}>›</button>
     <div class="ov b"><div class="kick">${esc(d.cidade)}</div><h1>${esc(d.titulo)}</h1></div>
+  </div>
+  <div class="dnav">
+    <button id="prev" ${sel === 0 ? 'disabled' : ''}>‹ ${sel > 0 ? fmt(DIAS[sel - 1].data) : 'Início'}</button>
+    <button id="next" ${sel === DIAS.length - 1 ? 'disabled' : ''}>${nx ? fmt(nx.data) : 'Fim'} ›</button>
   </div>
   ${isToday && evening ? tomorrow : ''}
   <div class="card">
