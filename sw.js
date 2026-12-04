@@ -1,7 +1,7 @@
 // Guarda o app no celular para funcionar sem internet.
 // Arquivos do app: mostra a cópia guardada e atualiza em segundo plano.
 // Clima e câmbio: só pela rede (o app já guarda a última resposta).
-const CACHE = 'viagem-v1';
+const CACHE = 'viagem-v2';
 const CORE = ['./', 'index.html', 'roteiro.json', 'modelos3d.js', 'manifest.json', 'icon-192.png',
   'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'];
 

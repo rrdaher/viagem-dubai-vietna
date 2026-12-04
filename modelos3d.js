@@ -441,9 +441,10 @@
   }
   function fit(aspect) { // enquadra a ilha (raio ~3.4) em qualquer proporção
     const tv = Math.tan(T.MathUtils.degToRad(cam.fov / 2));
-    const dist = Math.max(3.5 / (tv * aspect), 3.3 / tv) * 1.04;
+    const dist = Math.max(3.5 / (tv * aspect), 3.3 / tv) * (aspect === 1 ? 1.04 : 1.12);
     cam.aspect = aspect;
-    cam.position.set(0, dist * 0.42, dist * 0.9); cam.lookAt(0, 1.0, 0);
+    // no palco o título ocupa a parte de baixo: olhar mais para baixo sobe a maquete no quadro
+    cam.position.set(0, dist * 0.42, dist * 0.9); cam.lookAt(0, aspect === 1 ? 1.0 : -0.5, 0);
     cam.updateProjectionMatrix();
   }
   function loop(ts) {

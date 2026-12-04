@@ -199,7 +199,6 @@ function renderHoje() {
   ${pre}
   <div class="stage" id="stage" style="background:linear-gradient(${sky[0]},${sky[1]})">
     <div class="ov t"><div class="kick">Dia ${sel + 1} de ${DIAS.length} · ${SEMF[dd.getDay()]}, ${dd.getDate()} ${MES[dd.getMonth()]}</div></div>
-    <span class="hint">arraste para girar</span>
     <button class="nav3 l" id="prev" aria-label="Dia anterior" ${sel === 0 ? 'disabled' : ''}>‹</button>
     <button class="nav3 r" id="next" aria-label="Próximo dia" ${sel === DIAS.length - 1 ? 'disabled' : ''}>›</button>
     <div class="ov b"><div class="kick">${esc(d.cidade)}</div><h1>${esc(d.titulo)}</h1></div>
@@ -221,7 +220,7 @@ function renderHoje() {
   <div class="card phrase"><div><div class="small mute">Frase do dia</div><div class="p">${esc(d.frase.orig)}</div></div><div><div class="small mute">Significa</div><div style="font-weight:700;font-size:17px">${esc(d.frase.pt)}</div></div></div>
   <div class="card"><div class="small mute">Você sabia?</div><p style="margin:6px 0 0">${esc(d.curio)}</p></div>
   <h2>O que levar</h2>
-  <div class="card">${d.levar.map((x, i) => { const k = 'lv-' + d.data + '-' + i; return `<label class="check"><input type="checkbox" data-k="${k}" ${ls.get(k, false) ? 'checked' : ''}>${esc(x)}</label>`; }).join('')}<div class="small mute">Marcações ficam só no seu celular.</div></div>
+  <div class="card">${d.levar.map((x, i) => { const k = 'lv-' + d.data + '-' + i; return `<label class="check"><input type="checkbox" data-k="${k}" ${ls.get(k, false) ? 'checked' : ''}>${esc(x)}</label>`; }).join('')}</div>
   ${isToday && evening ? '' : (nx ? '<h2>Próximo dia</h2>' + tomorrow : '<div class="card" style="margin-top:24px"><h3>Fim da viagem</h3><p class="mute">Boa volta para casa!</p></div>')}`;
   const st = $('#stage');
   if (!Modelos3D.mount(st, d.modelo)) st.insertAdjacentHTML('beforeend', '<p class="hint" style="top:50%">Maquete indisponível</p>');
