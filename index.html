@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dubai e Vietnã</title>
+<meta name="theme-color" content="#11143a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Viagem">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: caderno de viagem de família, alegre e direto, para ler andando na rua.
+   IDEA: um passaporte-maquete: cada dia é um carimbo com sua miniatura 3D.
+   PICTURE: a maquete cartunesca do dia, grande, girando sob o céu daquele lugar.
+   COLOUR and TYPE: Emirados = noite índigo + dourado; Vietnã = jade + vermelho laca. Fredoka nos títulos, Nunito Sans no texto.
+   LAYOUT: coluna única de celular, navegação fixa embaixo, maquete no topo da aba Hoje. */
+:root{color-scheme:light;--bg:#eef5ef;--card:#ffffff;--ink:#12302a;--mute:#4f6b63;--line:#d3e3da;--acc:#d8342c;--sup:#1f8a5b;--soft:#e2efe6;--chip:#fbe6d9}
+body[data-pais=ae]{color-scheme:dark;--bg:#11143a;--card:#1b2050;--ink:#f7f0e1;--mute:#b9b6d6;--line:#2e3570;--acc:#f0b84c;--sup:#9aa2ff;--soft:#232a62;--chip:#3a3a2a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body[data-pais=vn]{color-scheme:dark;--bg:#0d241e;--card:#143229;--ink:#eaf6ef;--mute:#9fc2b4;--line:#22483c;--acc:#ff6a5c;--sup:#4fd194;--soft:#183c31;--chip:#3b2a24}}
+:root[data-theme=dark] body[data-pais=vn]{color-scheme:dark;--bg:#0d241e;--card:#143229;--ink:#eaf6ef;--mute:#9fc2b4;--line:#22483c;--acc:#ff6a5c;--sup:#4fd194;--soft:#183c31;--chip:#3b2a24}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;transition:background .4s}
+h1,h2,h3,.f{font-family:Fredoka,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:22px;margin:28px 0 12px}
+a{color:var(--sup)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:640px;margin:0 auto;padding:0 16px calc(96px + env(safe-area-inset-bottom))}
+.view{display:none}.view.on{display:block}
+.top{padding:calc(14px + env(safe-area-inset-top)) 0 10px;display:flex;align-items:center;gap:10px;justify-content:space-between;min-height:62px}
+.top .f{font-size:18px}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;min-height:40px;font-size:14px;font-weight:700}
+.card{background:var(--card);border-radius:20px;padding:18px;margin:12px 0;border:1px solid var(--line)}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+.stage{position:relative;height:min(52vh,430px);border-radius:26px;overflow:hidden;margin-top:4px}
+.stage canvas{position:absolute;inset:0;display:block;cursor:grab}
+.stage .ov{position:absolute;left:0;right:0;padding:16px 18px;pointer-events:none;color:#14213d}
+.stage .ov.t{top:0}.stage .ov.b{bottom:0;background:linear-gradient(transparent,rgba(255,255,255,.75) 55%)}
+body[data-pais=ae] .stage .ov.b{background:linear-gradient(transparent,rgba(17,20,58,.85) 55%);color:#fff}
+body[data-pais=ae] .stage .ov.t{color:#fff}
+.stage h1{font-size:clamp(30px,8.5vw,44px)}
+.kick{font-weight:700;font-size:14px;opacity:.85}
+.nav3{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.75);font-size:22px;font-weight:700;color:#14213d;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.nav3.l{left:10px}.nav3.r{right:10px}.nav3:disabled{opacity:.3}
+.hint{position:absolute;right:14px;top:16px;font-size:12px;background:rgba(255,255,255,.7);color:#14213d;border-radius:99px;padding:4px 10px}
+.banner{background:var(--acc);color:#fff;border-radius:20px;padding:16px 18px;margin:8px 0 12px;display:flex;align-items:center;gap:14px}
+body[data-pais=ae] .banner{color:#1b1b2f}
+.banner b{font-family:Fredoka;font-size:40px;line-height:1}
+.wx{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center}
+.wx .tmp{font-family:Fredoka;font-size:44px;line-height:1;font-weight:600;white-space:nowrap}
+.wx .tmp small{font-size:20px;color:var(--mute)}
+.live{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px;background:var(--sup);color:var(--bg);margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{background:var(--soft);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600;white-space:nowrap}
+.ag{list-style:none;padding:0;margin:0}
+.ag li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.ag li:first-child{border-top:0}
+.ag .h{font-family:Fredoka;font-weight:600;color:var(--acc);font-size:16px;white-space:nowrap}
+.ag .tt{font-weight:700;font-size:17px}
+.ag .d{color:var(--mute);font-size:15px;margin-top:2px}
+.tick{display:flex;gap:10px;align-items:flex-start;padding:8px 0}
+.tick i{flex:none;width:22px;height:22px;border-radius:7px;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px;margin-top:1px}
+body[data-pais=ae] .tick i{color:#1b1b2f}
+.tips{margin:0;padding-left:20px}.tips li{margin:6px 0}
+.phrase{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.phrase .p{font-family:Fredoka;font-size:26px;font-weight:600;color:var(--acc);line-height:1.1}
+.check{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+.check input{width:22px;height:22px;accent-color:var(--sup)}
+.tomorrow{border:2px dashed var(--acc);background:transparent}
+.tomorrow h3{font-size:24px;margin:4px 0 8px}
+.seg{display:flex;gap:8px;margin:6px 0 14px}
+.seg span{flex:1;border-radius:14px;padding:10px 12px;font-weight:700;font-size:14px}
+.seg .ae{background:#1b2050;color:#f0b84c}.seg .vn{background:#1f8a5b;color:#fff}
+.day{display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px 14px 10px 10px;margin:10px 0}
+.day.today{border:2px solid var(--acc)}
+.day .th{width:88px;height:88px;border-radius:16px;display:block;object-fit:cover}
+.day .dt{font-family:Fredoka;font-size:15px;color:var(--acc);font-weight:600}
+.day .ti{font-family:Fredoka;font-size:19px;font-weight:600;line-height:1.15;margin:2px 0}
+.day .ci{font-size:14px;color:var(--mute)}
+.flag{font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px;background:var(--chip);margin-left:6px}
+.amt{display:flex;align-items:baseline;gap:8px;border-bottom:3px solid var(--acc);padding-bottom:6px}
+.amt input{flex:1;width:100%;border:0;background:transparent;color:var(--ink);font:600 clamp(40px,12vw,60px)/1 Fredoka;outline:none}
+.amt span{font:600 22px Fredoka;color:var(--mute)}
+.curs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:14px 0}
+.curs button{min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:700}
+.curs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+body[data-pais=ae] .curs button.on{color:#1b1b2f}
+.res{display:grid;gap:8px}
+.res div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;background:var(--soft);border-radius:16px;padding:14px 16px}
+.res b{font:600 clamp(22px,7vw,28px) Fredoka;white-space:nowrap}
+.qk{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.qk button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;min-height:40px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:9px 4px;border-top:1px solid var(--line);text-align:left}
+td.n,th.n{text-align:right;white-space:nowrap}
+.rates label{display:grid;grid-template-columns:1fr 130px;align-items:center;gap:10px;margin:8px 0}
+input[type=number]{font:16px "Nunito Sans";color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+.btn{border:0;background:var(--acc);color:#fff;border-radius:14px;padding:12px 18px;min-height:46px;font-weight:700}
+body[data-pais=ae] .btn{color:#1b1b2f}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
+nav a{display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--mute);font-size:12px;font-weight:700;padding:6px 0;min-height:52px}
+nav a svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav a.on{color:var(--acc)}
+.inf h3{font-size:18px;margin:0 0 8px}
+.inf p{margin:6px 0}
+@media (prefers-reduced-motion:reduce){body{transition:none}}
+</style>
+</head>
+<body data-pais="ae">
+<main>
+  <section class="view" id="v-hoje"></section>
+  <section class="view" id="v-roteiro"></section>
+  <section class="view" id="v-cambio"></section>
+  <section class="view" id="v-infos"></section>
+  <p id="boot" class="mute" style="padding-top:40vh;text-align:center">Carregando o roteiro…</p>
+</main>
+<nav>
+  <a href="#hoje" data-v="hoje"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</a>
+  <a href="#roteiro" data-v="roteiro"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Roteiro</a>
+  <a href="#cambio" data-v="cambio"><svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Câmbio</a>
+  <a href="#infos" data-v="infos"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Infos</a>
+</nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="modelos3d.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ls = { get(k, d) { try { const v = localStorage.getItem('vg-' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { v == null ? localStorage.removeItem('vg-' + k) : localStorage.setItem('vg-' + k, JSON.stringify(v)); } catch (e) {} } };
+const SEM = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'], SEMF = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+const MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const parse = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const fmt = s => { const d = parse(s); return SEM[d.getDay()] + ', ' + d.getDate() + ' ' + MES[d.getMonth()]; };
+const hhmm = t => new Date(t).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+const REF = { B: 'café da manhã', Br: 'brunch', L: 'almoço', D: 'jantar' };
+
+let R = null, DIAS = [], sel = 0, view = 'hoje';
+const DEF = { usdBrl: 5.5, usdVnd: 26300, usdAed: 3.6725 };
+let fx = ls.get('fx', null);            // cotação automática {usdBrl, usdVnd, usdAed, t}
+let manual = ls.get('rates-manual', null);
+let rates = Object.assign({}, DEF, fx || {}, manual || {});
+let cur = ls.get('cur', 'BRL'), amount = ls.get('amt', '100');
+
+function todayIdx() {
+  const t = iso(new Date());
+  if (t < DIAS[0].data) return { i: 0, st: 'antes' };
+  if (t > DIAS[DIAS.length - 1].data) return { i: DIAS.length - 1, st: 'depois' };
+  return { i: DIAS.findIndex(d => d.data === t), st: 'durante' };
+}
+function setPais(p) { document.body.dataset.pais = p; }
+
+/* ---------------- CLIMA (Open-Meteo, sem chave) ---------------- */
+const WMO = c => c === 0 ? 'Céu limpo' : c <= 2 ? 'Sol entre nuvens' : c === 3 ? 'Nublado' : c <= 48 ? 'Neblina' : c <= 57 ? 'Garoa' : c <= 67 ? 'Chuva' : c <= 77 ? 'Neve' : c <= 82 ? 'Pancadas de chuva' : 'Trovoadas';
+async function liveWx(d) {
+  const diff = Math.round((parse(d.data) - parse(iso(new Date()))) / 864e5);
+  if (diff < 0 || diff > 15) return null;
+  const k = 'wx-' + d.data + '-' + d.geo.join(','), c = ls.get(k, null);
+  if (c && Date.now() - c.t < 3 * 36e5) return c;
+  try {
+    const u = `https://api.open-meteo.com/v1/forecast?latitude=${d.geo[0]}&longitude=${d.geo[1]}&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&timezone=auto&start_date=${d.data}&end_date=${d.data}`;
+    const j = await (await fetch(u)).json();
+    if (!j.daily) return c;
+    const w = { max: Math.round(j.daily.temperature_2m_max[0]), min: Math.round(j.daily.temperature_2m_min[0]), chuva: j.daily.precipitation_probability_max[0] ?? 0, txt: WMO(j.daily.weather_code[0]), t: Date.now() };
+    ls.set(k, w); return w;
+  } catch (e) { return c; }
+}
+function wxHTML(d, w) {
+  const v = w || d.clima;
+  return `<div class="wx"><div class="tmp">${v.max}°<small> / ${v.min}°</small></div>
+    <div>${w ? '<span class="live">previsão</span><br>' : ''}<strong>${esc(v.txt)}</strong><div class="small mute">Chuva ${v.chuva}% · ${w ? 'atualizada ' + hhmm(w.t) : 'média histórica da época; a previsão real aparece até 15 dias antes'}</div></div></div>`;
+}
+
+/* ---------------- HOJE ---------------- */
+function renderHoje() {
+  const d = DIAS[sel], ti = todayIdx(), isToday = ti.st === 'durante' && ti.i === sel;
+  const evening = new Date().getHours() >= 18, nx = DIAS[sel + 1];
+  setPais(d.pais);
+  const sky = Modelos3D.sky(d.modelo), dd = parse(d.data);
+  let pre = '';
+  if (ti.st === 'antes') {
+    const n = Math.round((parse(DIAS[0].data) - parse(iso(new Date()))) / 864e5);
+    pre = `<div class="banner"><b>${n}</b><div><strong>${n === 1 ? 'dia' : 'dias'} para a viagem</strong><div class="small">Você está vendo uma prévia do dia ${sel + 1}.</div></div></div>`;
+  }
+  const tomorrow = nx ? `<div class="card tomorrow"><div class="kick" style="color:var(--acc)">${isToday ? 'Amanhã' : 'Dia seguinte'} · ${fmt(nx.data)}</div><h3>${esc(nx.titulo)}</h3>
+    <div class="small mute" id="wx-next">${esc(nx.cidade)} · ${nx.clima.max}° / ${nx.clima.min}° · ${esc(nx.clima.txt)}</div>
+    <p style="margin:10px 0 6px"><strong>${esc(nx.agenda[0].h)}:</strong> ${esc(nx.agenda[0].t)}</p>
+    <div class="chips">${nx.levar.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>
+    <button class="btn ghost" style="margin-top:12px" data-go="${sel + 1}">Ver o dia todo</button></div>` : '';
+  $('#v-hoje').innerHTML = `
+  <div class="top"><span class="f">Dubai + Vietnã</span>${isToday ? '<span class="pill" style="border-color:var(--acc)">Hoje</span>' : (sel === ti.i ? '' : `<button class="pill" id="goToday">${ti.st === 'antes' ? 'Voltar ao dia 1' : ti.st === 'depois' ? 'Último dia' : 'Ir para hoje'}</button>`)}</div>
+  ${pre}
+  <div class="stage" id="stage" style="background:linear-gradient(${sky[0]},${sky[1]})">
+    <div class="ov t"><div class="kick">Dia ${sel + 1} de ${DIAS.length} · ${SEMF[dd.getDay()]}, ${dd.getDate()} ${MES[dd.getMonth()]}</div></div>
+    <span class="hint">arraste para girar</span>
+    <button class="nav3 l" id="prev" aria-label="Dia anterior" ${sel === 0 ? 'disabled' : ''}>‹</button>
+    <button class="nav3 r" id="next" aria-label="Próximo dia" ${sel === DIAS.length - 1 ? 'disabled' : ''}>›</button>
+    <div class="ov b"><div class="kick">${esc(d.cidade)}</div><h1>${esc(d.titulo)}</h1></div>
+  </div>
+  ${isToday && evening ? tomorrow : ''}
+  <div class="card">
+    <div id="wx">${wxHTML(d, null)}</div>
+    <div class="chips">
+      <span class="chip">${esc(d.hotel)}</span>
+      ${d.refeicoes ? d.refeicoes.split(',').map(r => `<span class="chip">${REF[r.trim()]} incluído</span>`).join('') : ''}
+      ${d.livre ? '<span class="chip" style="background:var(--acc);color:#fff">Dia livre</span>' : ''}
+    </div>
+  </div>
+  <h2>Programação</h2>
+  <div class="card"><ul class="ag">${d.agenda.map(a => `<li><span class="h">${esc(a.h)}</span><div><div class="tt">${esc(a.t)}</div>${a.d ? `<div class="d">${esc(a.d)}</div>` : ''}</div></li>`).join('')}</ul></div>
+  ${d.lembretes.length ? `<h2>Não esquecer</h2><div class="card">${d.lembretes.map(l => `<div class="tick"><i>!</i><span>${esc(l)}</span></div>`).join('')}</div>` : ''}
+  <h2>Dicas do lugar</h2>
+  <div class="card"><ul class="tips">${d.dicas.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
+  <div class="card phrase"><div><div class="small mute">Frase do dia</div><div class="p">${esc(d.frase.orig)}</div></div><div><div class="small mute">Significa</div><div style="font-weight:700;font-size:17px">${esc(d.frase.pt)}</div></div></div>
+  <div class="card"><div class="small mute">Você sabia?</div><p style="margin:6px 0 0">${esc(d.curio)}</p></div>
+  <h2>O que levar</h2>
+  <div class="card">${d.levar.map((x, i) => { const k = 'lv-' + d.data + '-' + i; return `<label class="check"><input type="checkbox" data-k="${k}" ${ls.get(k, false) ? 'checked' : ''}>${esc(x)}</label>`; }).join('')}<div class="small mute">Marcações ficam só no seu celular.</div></div>
+  ${isToday && evening ? '' : (nx ? '<h2>Próximo dia</h2>' + tomorrow : '<div class="card" style="margin-top:24px"><h3>Fim da viagem</h3><p class="mute">Boa volta para casa!</p></div>')}`;
+  const st = $('#stage');
+  if (!Modelos3D.mount(st, d.modelo)) st.insertAdjacentHTML('beforeend', '<p class="hint" style="top:50%">Maquete indisponível</p>');
+  const s0 = sel;
+  liveWx(d).then(w => { if (w && sel === s0 && view === 'hoje') $('#wx').innerHTML = wxHTML(d, w); });
+  if (nx) liveWx(nx).then(w => { const e = $('#wx-next'); if (w && e && sel === s0) e.textContent = `${nx.cidade} · ${w.max}° / ${w.min}° · ${w.txt} (previsão)`; });
+}
+function go(i) { sel = Math.max(0, Math.min(DIAS.length - 1, i)); if (view !== 'hoje') location.hash = 'hoje'; else renderHoje(); scrollTo(0, 0); }
+
+/* ---------------- ROTEIRO ---------------- */
+function renderRoteiro() {
+  const ti = todayIdx();
+  setPais(DIAS[sel].pais);
+  const nae = DIAS.filter(d => d.pais === 'ae').length;
+  $('#v-roteiro').innerHTML = `<div class="top"><h1 style="font-size:32px">Roteiro</h1><span class="mute small">${DIAS.length} dias</span></div>
+  <div class="seg"><span class="ae">Emirados · ${nae} dias</span><span class="vn">Vietnã · ${DIAS.length - nae} dias</span></div>
+  ${DIAS.map((d, i) => { const dd = parse(d.data); return `<button class="day ${ti.st === 'durante' && ti.i === i ? 'today' : ''}" data-go="${i}">
+    <img class="th" alt="" data-m="${d.modelo}" style="background:linear-gradient(${Modelos3D.sky(d.modelo).join(',')})">
+    <div><div class="dt">${SEM[dd.getDay()]} · ${dd.getDate()} ${MES[dd.getMonth()]} <span class="flag">${d.pais === 'ae' ? 'Emirados' : 'Vietnã'}</span>${d.livre ? '<span class="flag">livre</span>' : ''}</div>
+    <div class="ti">${esc(d.titulo)}</div><div class="ci">${esc(d.cidade)} · Dia ${i + 1}</div></div></button>`; }).join('')}`;
+  const imgs = [...document.querySelectorAll('#v-roteiro img[data-m]')];
+  let k = 0;
+  const step = () => { if (k >= imgs.length || view !== 'roteiro') return; try { imgs[k].src = Modelos3D.thumb(imgs[k].dataset.m); } catch (e) {} k++; setTimeout(step, 30); };
+  if (window.THREE) setTimeout(step, 50);
+}
+
+/* ---------------- CÂMBIO ---------------- */
+const CUR = { BRL: ['R$', 'Real'], USD: ['US$', 'Dólar'], AED: ['AED', 'Dirham'], VND: ['₫', 'Dong'] };
+const toUsd = { BRL: v => v / rates.usdBrl, USD: v => v, AED: v => v / rates.usdAed, VND: v => v / rates.usdVnd };
+const fromUsd = { BRL: v => v * rates.usdBrl, USD: v => v, AED: v => v * rates.usdAed, VND: v => v * rates.usdVnd };
+const money = (c, v) => (c === 'VND' ? Math.round(v / 100) * 100 : v).toLocaleString('pt-BR', { maximumFractionDigits: c === 'VND' ? 0 : 2, minimumFractionDigits: c === 'VND' ? 0 : 2 });
+async function loadFx() {
+  if (fx && Date.now() - fx.t < 6 * 36e5) return;
+  try {
+    const j = await (await fetch('https://open.er-api.com/v6/latest/USD')).json();
+    if (j.result !== 'success') return;
+    fx = { usdBrl: j.rates.BRL, usdVnd: j.rates.VND, usdAed: j.rates.AED, t: Date.now() };
+    ls.set('fx', fx);
+    rates = Object.assign({}, DEF, fx, manual || {});
+    if (view === 'cambio') renderCambio();
+  } catch (e) {}
+}
+function renderCambio() {
+  setPais(DIAS[sel].pais);
+  const loc = DIAS[todayIdx().i].pais === 'ae' ? 'AED' : 'VND';
+  const quick = { VND: [10000, 20000, 50000, 100000, 200000, 500000], AED: [5, 10, 20, 50, 100, 200], BRL: [10, 50, 100, 500], USD: [1, 5, 10, 50, 100] }[cur];
+  const notas = loc === 'VND' ? [10000, 20000, 50000, 100000, 200000, 500000] : [5, 10, 20, 50, 100, 500];
+  const src = manual ? 'Usando as taxas que você digitou.' : fx ? 'Cotação automática de ' + hhmm(fx.t) + '. Atualiza sozinha quando há internet.' : 'Sem internet ainda: usando taxas de referência.';
+  $('#v-cambio').innerHTML = `<div class="top"><h1 style="font-size:32px">Câmbio</h1><span class="mute small">moeda local: ${CUR[loc][1]}</span></div>
+  <div class="card">
+    <div class="amt"><span>${CUR[cur][0]}</span><input id="amt" inputmode="decimal" value="${esc(amount)}" aria-label="Valor"></div>
+    <div class="curs">${Object.keys(CUR).map(c => `<button data-cur="${c}" class="${c === cur ? 'on' : ''}">${c}</button>`).join('')}</div>
+    <div class="res" id="res"></div>
+    <div class="qk">${quick.map(q => `<button data-q="${q}">${q.toLocaleString('pt-BR')}</button>`).join('')}</div>
+  </div>
+  <h2>Notas de ${CUR[loc][1]} em reais</h2>
+  <div class="card"><table><thead><tr><th>Nota</th><th class="n">Em reais</th><th class="n">Em dólar</th></tr></thead><tbody>
+  ${notas.map(n => `<tr><td>${n.toLocaleString('pt-BR')} ${loc === 'VND' ? '₫' : 'AED'}</td><td class="n">R$ ${money('BRL', fromUsd.BRL(toUsd[loc](n)))}</td><td class="n">US$ ${money('USD', toUsd[loc](n))}</td></tr>`).join('')}
+  </tbody></table>
+  ${loc === 'VND' ? `<p class="small mute" style="margin:12px 0 0">Conta de cabeça: corte três zeros e divida por ${(Math.round(rates.usdVnd / rates.usdBrl / 100) / 10).toLocaleString('pt-BR')}. Ex.: 100.000 ₫ ≈ R$ ${money('BRL', fromUsd.BRL(toUsd.VND(100000)))}.</p>` : `<p class="small mute" style="margin:12px 0 0">Conta de cabeça: 1 dirham ≈ R$ ${money('BRL', rates.usdBrl / rates.usdAed)}.</p>`}</div>
+  <h2>Taxas usadas</h2>
+  <div class="card rates">
+    <p class="small" style="margin-top:0"><strong>${src}</strong></p>
+    <label>1 dólar em reais<input type="number" step="0.01" id="r-brl" value="${+rates.usdBrl.toFixed(4)}"></label>
+    <label>1 dólar em dong<input type="number" step="10" id="r-vnd" value="${Math.round(rates.usdVnd)}"></label>
+    <label>1 dólar em dirham<input type="number" step="0.0001" id="r-aed" value="${+rates.usdAed.toFixed(4)}"></label>
+    <p class="small mute">Na casa de câmbio a taxa real costuma ser um pouco pior. Se quiser usar a taxa que te ofereceram, digite e salve (fica só no seu celular).</p>
+    <button class="btn" id="saveRates">Usar estas taxas</button> ${manual ? '<button class="btn ghost" id="autoRates">Voltar à automática</button>' : ''}
+  </div>`;
+  calc();
+}
+function calc() {
+  const v = parseFloat(String(amount).replace(/\./g, '').replace(',', '.')) || 0, u = toUsd[cur](v);
+  const el = $('#res'); if (!el) return;
+  el.innerHTML = Object.keys(CUR).filter(c => c !== cur).map(c => `<div><span>${CUR[c][1]}</span><b>${CUR[c][0]} ${money(c, fromUsd[c](u))}</b></div>`).join('');
+}
+
+/* ---------------- INFOS ---------------- */
+function renderInfos() {
+  setPais(DIAS[sel].pais);
+  $('#v-infos').innerHTML = `<div class="top"><h1 style="font-size:32px">Infos úteis</h1></div>
+  <div class="card inf"><h3>Contatos no Vietnã</h3>
+    <p><strong>Hanh Vu</strong>, consultora da Horizon Vietnam Travel<br>WhatsApp <a href="https://wa.me/84819616102">+84 81 96 16 102</a></p>
+    <p><strong>Plantão da agência</strong> (português, 24h)<br>WhatsApp <a href="https://wa.me/84383635969">+84 38 363 5969</a> · Tel. +84 35454 386</p></div>
+  <div class="card inf"><h3>Emergência</h3><table><tbody>
+    <tr><td>Emirados: polícia</td><td class="n"><strong>999</strong></td></tr><tr><td>Emirados: ambulância</td><td class="n"><strong>998</strong></td></tr>
+    <tr><td>Vietnã: polícia</td><td class="n"><strong>113</strong></td></tr><tr><td>Vietnã: bombeiros</td><td class="n"><strong>114</strong></td></tr><tr><td>Vietnã: ambulância</td><td class="n"><strong>115</strong></td></tr></tbody></table></div>
+  <div class="card inf"><h3>Hotéis</h3><table><tbody>${R.hoteis.map(h => `<tr><td><strong>${esc(h.cidade)}</strong><br>${h.url ? `<a href="${esc(h.url)}">${esc(h.nome)}</a>` : esc(h.nome)}</td><td class="n mute">${esc(h.noites)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="card inf"><h3>Voos</h3><table><tbody>${R.voos.map(v => `<tr><td style="width:56px"><strong>${esc(v.data)}</strong></td><td>${esc(v.rota)}</td><td class="n mute">${esc(v.info)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="card inf"><h3>Fuso, tomada e documentos</h3>
+    <p><strong>Fuso:</strong> Dubai 7h à frente de Brasília; Vietnã 10h à frente.</p>
+    <p><strong>Tomada:</strong> Dubai tipo G (britânica, 230V). Vietnã tipos A e C (pinos chatos ou redondos, 220V). Um adaptador universal resolve.</p>
+    <p><strong>Visto:</strong> Emirados sem visto para brasileiros. Vietnã exige e-Visa (a agência ajuda a fazer).</p>
+    <p><strong>Seguro viagem:</strong> não está incluso no pacote.</p></div>
+  <div class="card inf"><h3>Gorjetas no Vietnã</h3><p class="small mute">Sugestão da agência, nunca obrigatória.</p><table><tbody>
+    <tr><td>Guia local</td><td class="n">5 EUR / pessoa / dia</td></tr><tr><td>Motorista</td><td class="n">2–3 EUR / pessoa / dia</td></tr><tr><td>Carregador do hotel</td><td class="n">1 EUR / quarto</td></tr></tbody></table></div>
+  <div class="card inf"><h3>Instalar no celular</h3>
+    <p><strong>iPhone:</strong> abra no Safari, toque em Compartilhar e depois em "Adicionar à Tela de Início".</p>
+    <p><strong>Android:</strong> no Chrome, toque nos três pontinhos e em "Adicionar à tela inicial".</p>
+    <p class="small mute">Depois de aberto uma vez com internet, o roteiro funciona offline.</p></div>
+  <div class="card inf"><h3>O grupo</h3><div class="chips">${R.grupo.map(n => `<span class="chip">${esc(n)}</span>`).join('')}</div></div>`;
+}
+
+/* ---------------- ROTAS E EVENTOS ---------------- */
+function render() {
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + view));
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.v === view));
+  ({ hoje: renderHoje, roteiro: renderRoteiro, cambio: renderCambio, infos: renderInfos })[view]();
+}
+function route() {
+  let h = location.hash.slice(1);
+  const m = h.match(/^dia-(\d{4}-\d{2}-\d{2})$/);
+  if (m) { const i = DIAS.findIndex(d => d.data === m[1]); if (i >= 0) sel = i; h = 'hoje'; }
+  view = ['hoje', 'roteiro', 'cambio', 'infos'].includes(h) ? h : 'hoje';
+  render(); scrollTo(0, 0);
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button, a'); if (!t) return;
+  if (t.id === 'prev') return go(sel - 1);
+  if (t.id === 'next') return go(sel + 1);
+  if (t.id === 'goToday') return go(todayIdx().i);
+  if (t.dataset.go != null) return go(+t.dataset.go);
+  if (t.dataset.cur) { const v = parseFloat(String(amount).replace(/\./g, '').replace(',', '.')) || 0; amount = String(+fromUsd[t.dataset.cur](toUsd[cur](v)).toFixed(t.dataset.cur === 'VND' ? 0 : 2)).replace('.', ','); cur = t.dataset.cur; ls.set('cur', cur); ls.set('amt', amount); return renderCambio(); }
+  if (t.dataset.q) { amount = t.dataset.q; ls.set('amt', amount); $('#amt').value = amount; return calc(); }
+  if (t.id === 'saveRates') { manual = { usdBrl: +$('#r-brl').value || rates.usdBrl, usdVnd: +$('#r-vnd').value || rates.usdVnd, usdAed: +$('#r-aed').value || rates.usdAed }; ls.set('rates-manual', manual); rates = Object.assign({}, DEF, fx || {}, manual); return renderCambio(); }
+  if (t.id === 'autoRates') { manual = null; ls.set('rates-manual', null); rates = Object.assign({}, DEF, fx || {}); return renderCambio(); }
+});
+document.addEventListener('input', e => { if (e.target.id === 'amt') { amount = e.target.value; ls.set('amt', amount); calc(); } });
+document.addEventListener('change', e => { if (e.target.dataset.k) ls.set(e.target.dataset.k, e.target.checked); });
+fetch('roteiro.json').then(r => r.json()).then(j => {
+  R = j; DIAS = j.dias; sel = todayIdx().i;
+  $('#boot').remove();
+  addEventListener('hashchange', route);
+  route();
+  loadFx();
+}).catch(() => { $('#boot').textContent = 'Não foi possível carregar o roteiro. Abra de novo com internet.'; });
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

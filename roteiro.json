@@ -1,0 +1,1112 @@
+{
+ "grupo": [
+  "Flávia",
+  "Carlinhos",
+  "Malá",
+  "Lulu",
+  "Rafa",
+  "Marina",
+  "Lenna",
+  "Rodrigo"
+ ],
+ "dias": [
+  {
+   "data": "2026-12-27",
+   "pais": "ae",
+   "cidade": "Dubai",
+   "titulo": "Chegada a Dubai",
+   "modelo": "aviao",
+   "hotel": "Hotel em Dubai (a definir)",
+   "refeicoes": "",
+   "clima": {
+    "max": 24,
+    "min": 16,
+    "chuva": 5,
+    "txt": "Ensolarado e seco"
+   },
+   "agenda": [
+    {
+     "h": "01h30",
+     "t": "Voo Guarulhos → Dubai",
+     "d": "Saída na madrugada de domingo (na prática, a noite do dia 26). São cerca de 14h de voo."
+    },
+    {
+     "h": "Chegada",
+     "t": "Transfer até o hotel",
+     "d": "Transfer de ida e volta já está pago."
+    },
+    {
+     "h": "Noite",
+     "t": "Descanso e ajuste ao fuso",
+     "d": "Dubai fica 7h à frente de Brasília."
+    }
+   ],
+   "dicas": [
+    "Brasileiros não precisam de visto para os Emirados: o carimbo de entrada é feito no aeroporto.",
+    "A tomada é tipo G (três pinos retangulares, padrão britânico): leve adaptador.",
+    "Durma assim que der na hora local; o sol da manhã ajuda a acertar o relógio do corpo."
+   ],
+   "frase": {
+    "orig": "Marhaba",
+    "pt": "Olá (árabe)"
+   },
+   "curio": "O aeroporto de Dubai (DXB) é o mais movimentado do mundo em passageiros internacionais.",
+   "lembretes": [
+    "Transfer ida e volta: pago"
+   ],
+   "levar": [
+    "Passaporte",
+    "Adaptador tipo G",
+    "Roupa leve"
+   ],
+   "geo": [
+    25.2,
+    55.27
+   ]
+  },
+  {
+   "data": "2026-12-28",
+   "pais": "ae",
+   "cidade": "Deserto de Dubai",
+   "titulo": "Safari no deserto",
+   "modelo": "deserto",
+   "hotel": "Hotel em Dubai (a definir)",
+   "refeicoes": "D",
+   "clima": {
+    "max": 24,
+    "min": 15,
+    "chuva": 5,
+    "txt": "Sol forte de dia, frio à noite no deserto"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Livre",
+     "d": "Manhã tranquila para recuperar da viagem."
+    },
+    {
+     "h": "Tarde",
+     "t": "Safari de jipe nas dunas",
+     "d": "Saída do hotel. Dune bashing (jipe subindo e descendo as dunas), parada para fotos no pôr do sol."
+    },
+    {
+     "h": "Noite",
+     "t": "Jantar no acampamento",
+     "d": "Jantar no deserto com apresentações típicas."
+    }
+   ],
+   "dicas": [
+    "Quem enjoa em carro: tome o remédio antes. O dune bashing sacode bastante.",
+    "À noite o deserto esfria muito: leve um casaco.",
+    "Óculos escuros e lenço ajudam contra areia e vento."
+   ],
+   "frase": {
+    "orig": "Shukran",
+    "pt": "Obrigado"
+   },
+   "curio": "As dunas mudam de lugar com o vento: os guias leem o terreno a cada passeio.",
+   "lembretes": [
+    "Safari: agendar com saída do hotel à tarde"
+   ],
+   "levar": [
+    "Casaco",
+    "Óculos escuros",
+    "Remédio para enjoo",
+    "Tênis fechado"
+   ],
+   "geo": [
+    24.9,
+    55.6
+   ]
+  },
+  {
+   "data": "2026-12-29",
+   "pais": "ae",
+   "cidade": "Dubai",
+   "titulo": "Dubai antiga e moderna",
+   "modelo": "abra",
+   "hotel": "Hotel em Dubai (a definir)",
+   "refeicoes": "",
+   "clima": {
+    "max": 24,
+    "min": 16,
+    "chuva": 5,
+    "txt": "Ensolarado, brisa no fim do dia"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Al Fahidi e Souks",
+     "d": "Bairro histórico com torres de vento, depois os mercados do ouro e das especiarias do outro lado do Creek."
+    },
+    {
+     "h": "Início da tarde",
+     "t": "Palm Jumeirah e Atlantis",
+     "d": "A ilha artificial em forma de palmeira, com o hotel Atlantis na ponta."
+    },
+    {
+     "h": "Fim da tarde",
+     "t": "Passeio de barco na Marina",
+     "d": "Ingressos comprados."
+    },
+    {
+     "h": "Noite",
+     "t": "Global Village",
+     "d": "Parque com pavilhões de dezenas de países, comida e compras. Ingressos comprados."
+    }
+   ],
+   "dicas": [
+    "A travessia do Creek de abra (barquinho de madeira) custa só 1 dirham e leva poucos minutos.",
+    "No souk, pechinchar é esperado: comece oferecendo bem menos que o preço pedido.",
+    "Global Village abre no fim da tarde e fica lotado depois das 20h."
+   ],
+   "frase": {
+    "orig": "Bikam?",
+    "pt": "Quanto custa?"
+   },
+   "curio": "As torres de vento de Al Fahidi eram o ar-condicionado antes da eletricidade: captam a brisa e a jogam para dentro das casas.",
+   "lembretes": [
+    "Passeio de barco: ingressos comprados",
+    "Global Village: ingressos comprados"
+   ],
+   "levar": [
+    "Dirham em espécie para o souk",
+    "Protetor solar",
+    "Sapato confortável"
+   ],
+   "geo": [
+    25.2,
+    55.27
+   ]
+  },
+  {
+   "data": "2026-12-30",
+   "pais": "ae",
+   "cidade": "Abu Dhabi",
+   "titulo": "Abu Dhabi",
+   "modelo": "mesquita",
+   "hotel": "Hotel em Dubai (a definir)",
+   "refeicoes": "",
+   "clima": {
+    "max": 24,
+    "min": 14,
+    "chuva": 5,
+    "txt": "Ensolarado"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Ferrari World",
+     "d": "Parque da Ferrari, com a Formula Rossa. Ingresso com fura-fila (Quick Pass)."
+    },
+    {
+     "h": "Meio da tarde",
+     "t": "Louvre Abu Dhabi",
+     "d": "Visto por fora: a cúpula rendada que filtra o sol."
+    },
+    {
+     "h": "Pôr do sol",
+     "t": "Mesquita Sheikh Zayed",
+     "d": "A mesquita branca de mármore, mais bonita ao entardecer, quando a iluminação acende."
+    }
+   ],
+   "dicas": [
+    "Mesquita: mulheres com braços e pernas cobertos até o tornozelo e cabelo coberto por um lenço; homens de calça comprida. Roupa larga, não transparente.",
+    "A Formula Rossa chega a 240 km/h em 5 segundos: óculos de proteção são obrigatórios.",
+    "Abu Dhabi fica a cerca de 1h30 de carro de Dubai."
+   ],
+   "frase": {
+    "orig": "Yalla!",
+    "pt": "Vamos!"
+   },
+   "curio": "O tapete do salão principal da mesquita está entre os maiores do mundo, feito à mão por mais de mil artesãos.",
+   "lembretes": [
+    "Ferrari World: garantir Quick Pass para hoje",
+    "Mesquita: agendamento gratuito obrigatório no site oficial (fim da tarde)"
+   ],
+   "levar": [
+    "Lenço para o cabelo",
+    "Roupa que cubra braços e pernas",
+    "Água"
+   ],
+   "geo": [
+    24.45,
+    54.38
+   ]
+  },
+  {
+   "data": "2026-12-31",
+   "pais": "ae",
+   "cidade": "Dubai",
+   "titulo": "Praia e Réveillon",
+   "modelo": "fogos",
+   "hotel": "Hotel em Dubai (a definir)",
+   "refeicoes": "",
+   "clima": {
+    "max": 24,
+    "min": 16,
+    "chuva": 5,
+    "txt": "Ensolarado, noite agradável"
+   },
+   "agenda": [
+    {
+     "h": "Dia",
+     "t": "Praia e passeio de lancha",
+     "d": "Dia de mar no Golfo Pérsico."
+    },
+    {
+     "h": "Noite",
+     "t": "Virada de ano",
+     "d": "Local para ver os fogos ainda a definir."
+    }
+   ],
+   "dicas": [
+    "Na virada, Downtown (perto do Burj Khalifa) fecha ruas e estações de metrô horas antes. Combine com o grupo onde se encontrar se alguém se perder.",
+    "Celular carregado e um ponto de encontro definido valem ouro nessa noite.",
+    "Dubai vira o ano 7 horas antes do Brasil: dá para ligar para casa na meia-noite de lá às 17h de Brasília."
+   ],
+   "frase": {
+    "orig": "Sana saeeda!",
+    "pt": "Feliz ano novo!"
+   },
+   "curio": "O show de fogos do Burj Khalifa usa o prédio inteiro como palco, com luzes do topo à base.",
+   "lembretes": [
+    "Combinar ponto de encontro para a virada"
+   ],
+   "levar": [
+    "Roupa de banho",
+    "Protetor solar",
+    "Carregador portátil",
+    "Roupa para a virada"
+   ],
+   "geo": [
+    25.2,
+    55.27
+   ]
+  },
+  {
+   "data": "2027-01-01",
+   "pais": "ae",
+   "cidade": "Dubai",
+   "titulo": "Jardins e Burj Khalifa",
+   "modelo": "burj",
+   "hotel": "Hotel em Dubai (a definir)",
+   "refeicoes": "",
+   "clima": {
+    "max": 24,
+    "min": 16,
+    "chuva": 5,
+    "txt": "Ensolarado"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Miracle Garden",
+     "d": "Jardim com milhões de flores em formas gigantes. Ingressos comprados."
+    },
+    {
+     "h": "Tarde",
+     "t": "Dubai Mall",
+     "d": "O maior shopping da cidade, com aquário e a fonte dançante na frente."
+    },
+    {
+     "h": "Tarde/Noite",
+     "t": "Burj Khalifa",
+     "d": "Subida ao mirante do prédio mais alto do mundo."
+    }
+   ],
+   "dicas": [
+    "A fonte do Dubai Mall tem show a cada 30 minutos depois do anoitecer: vale ver do lado do lago.",
+    "No Miracle Garden vá cedo: o sol esquenta e enche perto do meio-dia.",
+    "Hoje à noite se arrume: o voo para Hanói sai às 3h da madrugada."
+   ],
+   "frase": {
+    "orig": "Ma'a salama",
+    "pt": "Tchau"
+   },
+   "curio": "O Burj Khalifa tem 828 metros: o topo vê o pôr do sol alguns minutos depois de quem está no chão.",
+   "lembretes": [
+    "Burj Khalifa: ingresso para o início da tarde",
+    "Miracle Garden: ingressos comprados",
+    "Malas prontas: voo às 3h"
+   ],
+   "levar": [
+    "Ingressos do Burj",
+    "Malas fechadas antes de sair",
+    "Passaporte à mão"
+   ],
+   "geo": [
+    25.2,
+    55.27
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "pais": "vn",
+   "cidade": "Hanói",
+   "titulo": "Chegada a Hanói",
+   "modelo": "hoankiem",
+   "hotel": "Classy C Hanoi Hotel",
+   "refeicoes": "",
+   "clima": {
+    "max": 19,
+    "min": 14,
+    "chuva": 30,
+    "txt": "Fresco e nublado, garoa possível"
+   },
+   "agenda": [
+    {
+     "h": "03h",
+     "t": "Voo Dubai → Hanói",
+     "d": "Voo EK0394, chegada às 12h40 no aeroporto de Noi Bai. Guia e motorista esperam o grupo."
+    },
+    {
+     "h": "Tarde",
+     "t": "Passeio pelo Bairro Antigo",
+     "d": "Bairro colonial francês e as ruas dos 36 ofícios, cada uma com seu tipo de comércio."
+    },
+    {
+     "h": "Fim da tarde",
+     "t": "Música, chá e meditação",
+     "d": "Apresentação de instrumentos tradicionais, cerimônia do chá e meditação com sinos."
+    },
+    {
+     "h": "Noite",
+     "t": "Massagem",
+     "d": "Massagem no corpo ou nos pés para relaxar do voo. Quarto disponível a partir das 14h."
+    }
+   ],
+   "dicas": [
+    "Para atravessar a rua: ande devagar e num ritmo constante. As motos desviam de você; não corra nem pare de repente.",
+    "Hoje é sábado: à noite as ruas em volta do Lago Hoan Kiem fecham para carros e viram calçadão.",
+    "O Vietnã fica 10h à frente de Brasília (3h à frente de Dubai)."
+   ],
+   "frase": {
+    "orig": "Xin chào",
+    "pt": "Olá"
+   },
+   "curio": "Pela lenda, uma tartaruga dourada do Lago Hoan Kiem pegou de volta a espada mágica de um rei. O nome quer dizer Lago da Espada Devolvida.",
+   "lembretes": [
+    "E-Visa do Vietnã impresso",
+    "Check-in no hotel a partir das 14h"
+   ],
+   "levar": [
+    "E-Visa",
+    "Casaco leve",
+    "Dongs em espécie"
+   ],
+   "geo": [
+    21.03,
+    105.85
+   ]
+  },
+  {
+   "data": "2027-01-03",
+   "pais": "vn",
+   "cidade": "Hanói",
+   "titulo": "Descobrindo Hanói",
+   "modelo": "templo",
+   "hotel": "Classy C Hanoi Hotel",
+   "refeicoes": "B",
+   "clima": {
+    "max": 19,
+    "min": 14,
+    "chuva": 30,
+    "txt": "Fresco, céu cinza"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Museu de Etnografia",
+     "d": "As casas, roupas e festas dos 54 povos do Vietnã, com casas tradicionais no jardim."
+    },
+    {
+     "h": "Manhã",
+     "t": "Templo da Literatura",
+     "d": "A primeira universidade do país, de 1070."
+    },
+    {
+     "h": "Tarde",
+     "t": "Pagode Tran Quoc",
+     "d": "O mais antigo de Hanói, com quase 1500 anos, no Lago Oeste."
+    },
+    {
+     "h": "Tarde",
+     "t": "Café de ovo e Bairro Antigo",
+     "d": "Café com creme de gema batida, depois as ruas Dinh Liet, Hang Bac e Hang Dao, o mercado da Hang Be e o Mercado Dong Xuan."
+    }
+   ],
+   "dicas": [
+    "Templos e pagodes: ombros e joelhos cobertos.",
+    "No Templo da Literatura, as tartarugas de pedra carregam os nomes dos doutores aprovados há séculos.",
+    "Dong Xuan é atacado: bom para lembrancinhas em quantidade."
+   ],
+   "frase": {
+    "orig": "Cảm ơn",
+    "pt": "Obrigado"
+   },
+   "curio": "O café de ovo surgiu em 1946, quando faltava leite em Hanói e um barista trocou o leite por gema batida com açúcar.",
+   "lembretes": [],
+   "levar": [
+    "Roupa que cubra ombros e joelhos",
+    "Dongs em notas pequenas"
+   ],
+   "geo": [
+    21.03,
+    105.85
+   ]
+  },
+  {
+   "data": "2027-01-04",
+   "pais": "vn",
+   "cidade": "Baía de Lan Ha",
+   "titulo": "Cruzeiro na baía",
+   "modelo": "halong",
+   "hotel": "La Casta Regal Cruise",
+   "refeicoes": "B, L, D",
+   "clima": {
+    "max": 19,
+    "min": 14,
+    "chuva": 25,
+    "txt": "Fresco, névoa sobre a baía"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Estrada Hanói → Ha Long",
+     "d": "Cerca de 3h de carro até o porto de Tuan Chau."
+    },
+    {
+     "h": "Almoço",
+     "t": "Almoço a bordo",
+     "d": "Começa o cruzeiro La Casta (24 cabines)."
+    },
+    {
+     "h": "Tarde",
+     "t": "Caiaque, natação e Ba Trai Dao",
+     "d": "Com tempo ruim, a parada vira a visita à Caverna Clara."
+    },
+    {
+     "h": "Noite",
+     "t": "Sunset party e aula de culinária",
+     "d": "Happy hour no pôr do sol, chef ensina pratos vietnamitas, jantar e pesca de lula. Noite a bordo."
+    }
+   ],
+   "dicas": [
+    "Em janeiro a água fica em torno de 20°C: dá para nadar, mas é fresca.",
+    "No deck venta e esfria à noite: leve casaco.",
+    "Leve uma mala pequena só para a noite no barco."
+   ],
+   "frase": {
+    "orig": "Một, hai, ba, dzô!",
+    "pt": "Um, dois, três, saúde! (brinde)"
+   },
+   "curio": "Ha Long quer dizer onde o dragão desce. Pela lenda, as quase 2 mil ilhas de calcário são joias que um dragão cuspiu para proteger o país.",
+   "lembretes": [
+    "Mala de mão para a noite no cruzeiro"
+   ],
+   "levar": [
+    "Roupa de banho",
+    "Casaco",
+    "Remédio para enjoo",
+    "Mala pequena"
+   ],
+   "geo": [
+    20.8,
+    107.08
+   ]
+  },
+  {
+   "data": "2027-01-05",
+   "pais": "vn",
+   "cidade": "Lan Ha → Hoi An",
+   "titulo": "Tai chi na baía e voo para Hoi An",
+   "modelo": "caiaque",
+   "hotel": "Hoi An Central Boutique",
+   "refeicoes": "B, Br",
+   "clima": {
+    "max": 24,
+    "min": 19,
+    "chuva": 40,
+    "txt": "Hoi An: ameno, chuva rápida possível"
+   },
+   "agenda": [
+    {
+     "h": "Amanhecer",
+     "t": "Tai chi no deck",
+     "d": "Sessão de tai chi no solário antes do café."
+    },
+    {
+     "h": "Manhã",
+     "t": "Caiaque em Tra Bau",
+     "d": "Remar livremente entre as rochas, ou nadar."
+    },
+    {
+     "h": "Meio-dia",
+     "t": "Brunch e volta a Hanói",
+     "d": "Refeição leve enquanto o barco volta ao porto."
+    },
+    {
+     "h": "Tarde",
+     "t": "Voo Hanói → Da Nang",
+     "d": "1h15 de voo, depois carro até Hoi An."
+    }
+   ],
+   "dicas": [
+    "Hoi An é famosa pelos alfaiates que fazem roupa sob medida em 24h. Se alguém quiser, encomende hoje à noite para provar amanhã.",
+    "À noite a cidade antiga acende centenas de lanternas coloridas: vale dar uma volta.",
+    "Prove o cao lầu, macarrão típico que só existe em Hoi An."
+   ],
+   "frase": {
+    "orig": "Bao nhiêu tiền?",
+    "pt": "Quanto custa?"
+   },
+   "curio": "A cidade antiga de Hoi An é Patrimônio da UNESCO desde 1999. No passado se chamava Faifo e era porto de comerciantes japoneses e chineses.",
+   "lembretes": [
+    "Voo doméstico Hanói → Da Nang"
+   ],
+   "levar": [
+    "Documentos para o voo",
+    "Guarda-chuva pequeno"
+   ],
+   "geo": [
+    15.88,
+    108.33
+   ]
+  },
+  {
+   "data": "2027-01-06",
+   "pais": "vn",
+   "cidade": "Hoi An",
+   "titulo": "Campo, barco-cesto e cidade antiga",
+   "modelo": "cesto",
+   "hotel": "Hoi An Central Boutique",
+   "refeicoes": "B, L",
+   "clima": {
+    "max": 24,
+    "min": 19,
+    "chuva": 40,
+    "txt": "Ameno, chuva rápida possível"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Bicicleta pelos arrozais",
+     "d": "10–12 km de aldeia em aldeia, com paradas no mercado Ba Le, arrozais e escolas. A volta é de carro elétrico."
+    },
+    {
+     "h": "Manhã",
+     "t": "Casa do Sr. Han e barco-cesto",
+     "d": "Chá verde com uma família de três gerações, pesca tradicional e passeio de thung chai pela floresta de coqueiros de Bay Mau."
+    },
+    {
+     "h": "Almoço",
+     "t": "Cozinhar com a família",
+     "d": "Massagem nos pés com ervas, depois panquecas crocantes, rolinhos de Hoi An e peixe na folha de bananeira."
+    },
+    {
+     "h": "Tarde",
+     "t": "Cidade antiga",
+     "d": "Ponte Japonesa, templo chinês, casa antiga e o bairro dos artesãos."
+    }
+   ],
+   "dicas": [
+    "Roupa leve que possa molhar e protetor solar para a bicicleta.",
+    "No barco-cesto os barqueiros costumam girar o barco: segure o celular.",
+    "Lanterna de seda é uma ótima lembrança e vem desmontada na mala."
+   ],
+   "frase": {
+    "orig": "Ngon quá!",
+    "pt": "Muito gostoso!"
+   },
+   "curio": "O barco-cesto nasceu porque os franceses cobravam imposto sobre barcos. Os pescadores disseram que era só um cesto.",
+   "lembretes": [],
+   "levar": [
+    "Tênis",
+    "Protetor solar",
+    "Chapéu",
+    "Roupa que pode molhar"
+   ],
+   "geo": [
+    15.88,
+    108.33
+   ]
+  },
+  {
+   "data": "2027-01-07",
+   "pais": "vn",
+   "cidade": "Da Nang → Ho Chi Minh",
+   "titulo": "Passo de Hai Van e Da Nang",
+   "modelo": "maos",
+   "hotel": "Northern Charm Hotel",
+   "refeicoes": "B",
+   "clima": {
+    "max": 25,
+    "min": 19,
+    "chuva": 40,
+    "txt": "Da Nang nublado; Ho Chi Minh quente à noite"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Passo de Hai Van",
+     "d": "Estrada na montanha com vista para a praia de Lang Co."
+    },
+    {
+     "h": "Opção 1",
+     "t": "Ponte Dourada (Ba Na Hills)",
+     "d": "A ponte segura por duas mãos gigantes de pedra, a 1400 m de altitude. Em janeiro costuma estar nublada."
+    },
+    {
+     "h": "Opção 2",
+     "t": "Península de Son Tra e Montanhas de Mármore",
+     "d": "Pagode Linh Ung com a estátua de 67 m e as grutas das Montanhas dos Cinco Elementos."
+    },
+    {
+     "h": "Noite",
+     "t": "Voo Da Nang → Ho Chi Minh",
+     "d": "1h15 de voo, transfer para o hotel."
+    }
+   ],
+   "dicas": [
+    "Opção ainda a decidir: a agência recomenda a Ponte Dourada só de março a setembro.",
+    "Em Ba Na Hills faz frio lá em cima (uns 15°C): casaco na mochila.",
+    "Ho Chi Minh é bem mais quente: deixe roupa leve por cima na mala."
+   ],
+   "frase": {
+    "orig": "Đẹp quá!",
+    "pt": "Que lindo!"
+   },
+   "curio": "O Passo de Hai Van divide o clima do país: ao norte, inverno fresco; ao sul, calor o ano todo.",
+   "lembretes": [
+    "Decidir entre opção 1 e opção 2",
+    "Voo doméstico Da Nang → Ho Chi Minh"
+   ],
+   "levar": [
+    "Casaco",
+    "Documentos para o voo"
+   ],
+   "geo": [
+    16.05,
+    108.2
+   ]
+  },
+  {
+   "data": "2027-01-08",
+   "pais": "vn",
+   "cidade": "Ho Chi Minh",
+   "titulo": "Túneis de Cu Chi e Saigon",
+   "modelo": "cuchi",
+   "hotel": "Northern Charm Hotel",
+   "refeicoes": "B",
+   "clima": {
+    "max": 32,
+    "min": 22,
+    "chuva": 5,
+    "txt": "Quente e seco"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Túneis de Cu Chi",
+     "d": "Rede de 200 km de túneis cavados à mão durante a guerra. Cerca de 1h30 de carro."
+    },
+    {
+     "h": "Tarde",
+     "t": "Museu da Guerra",
+     "d": "Fotos fortes e aviões no jardim. Alguns preferem pular parte da exposição."
+    },
+    {
+     "h": "Fim da tarde",
+     "t": "Catedral, Correios e Mercado Ben Thanh",
+     "d": "A catedral de tijolos franceses, o prédio dos Correios de Gustave Eiffel e o mercado central."
+    }
+   ],
+   "dicas": [
+    "Roupa que pode sujar e sapato fechado para Cu Chi: entrar no túnel é opcional e bem apertado.",
+    "No Ben Thanh, pechinche: começar em metade do preço é normal.",
+    "Para se locomover sozinhos, use o app Grab (o Uber de lá)."
+   ],
+   "frase": {
+    "orig": "Cà phê sữa đá",
+    "pt": "Café gelado com leite condensado"
+   },
+   "curio": "Nos túneis havia cozinhas com chaminés que soltavam a fumaça longe, para não denunciar a entrada.",
+   "lembretes": [],
+   "levar": [
+    "Roupa que pode sujar",
+    "Repelente",
+    "Água",
+    "Protetor solar"
+   ],
+   "geo": [
+    10.78,
+    106.7
+   ]
+  },
+  {
+   "data": "2027-01-09",
+   "pais": "vn",
+   "cidade": "Delta do Mekong",
+   "titulo": "Delta do Mekong",
+   "modelo": "mekong",
+   "hotel": "Northern Charm Hotel",
+   "refeicoes": "B",
+   "clima": {
+    "max": 31,
+    "min": 22,
+    "chuva": 5,
+    "txt": "Quente e úmido"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "My Tho e o rio Tien",
+     "d": "Cerca de 2h de carro. Barco pelas ilhas do Dragão, Unicórnio, Tartaruga e Fênix."
+    },
+    {
+     "h": "Manhã",
+     "t": "Ilha do Unicórnio",
+     "d": "Mel direto da colmeia, jardim de orquídeas, chocolate local, frutas e música Don Ca Tai Tu."
+    },
+    {
+     "h": "Tarde",
+     "t": "Doces de coco e barco a remo",
+     "d": "Oficina de coco de Ben Tre e passeio de canoa entre coqueiros."
+    },
+    {
+     "h": "Fim da tarde",
+     "t": "Volta a Ho Chi Minh",
+     "d": ""
+    }
+   ],
+   "dicas": [
+    "Chapéu, protetor e repelente: muito sol no barco.",
+    "Prove as frutas que não temos no Brasil: rambutan, longan e fruta-dragão vermelha.",
+    "Bala de coco de Ben Tre é um presente fácil de levar."
+   ],
+   "frase": {
+    "orig": "Không cay",
+    "pt": "Sem pimenta"
+   },
+   "curio": "O Delta do Mekong é o celeiro do Vietnã: produz mais da metade do arroz do país.",
+   "lembretes": [],
+   "levar": [
+    "Chapéu",
+    "Repelente",
+    "Protetor solar",
+    "Dongs para doces e frutas"
+   ],
+   "geo": [
+    10.36,
+    106.36
+   ]
+  },
+  {
+   "data": "2027-01-10",
+   "pais": "vn",
+   "cidade": "Phu Quoc",
+   "titulo": "Voo para a ilha de Phu Quoc",
+   "modelo": "praia",
+   "hotel": "L'Azure Resort and Spa",
+   "refeicoes": "B",
+   "clima": {
+    "max": 30,
+    "min": 23,
+    "chuva": 5,
+    "txt": "Seco, o melhor clima do ano"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Voo Ho Chi Minh → Phu Quoc",
+     "d": "55 minutos de voo, transfer até o resort. Sem guia a partir daqui."
+    },
+    {
+     "h": "Tarde",
+     "t": "Livre",
+     "d": "Praia de areia branca."
+    }
+   ],
+   "dicas": [
+    "Janeiro é alta temporada em Phu Quoc: mar calmo e quase sem chuva.",
+    "O sol é forte mesmo com vento: reaplique o protetor."
+   ],
+   "frase": {
+    "orig": "Tạm biệt",
+    "pt": "Tchau"
+   },
+   "curio": "Phu Quoc fica mais perto do Camboja do que do continente vietnamita.",
+   "lembretes": [
+    "Voo doméstico Ho Chi Minh → Phu Quoc"
+   ],
+   "levar": [
+    "Roupa de banho",
+    "Protetor solar",
+    "Chinelo"
+   ],
+   "geo": [
+    10.22,
+    103.96
+   ]
+  },
+  {
+   "data": "2027-01-11",
+   "pais": "vn",
+   "cidade": "Phu Quoc",
+   "titulo": "Dia livre na praia",
+   "modelo": "rede",
+   "livre": true,
+   "hotel": "L'Azure Resort and Spa",
+   "refeicoes": "B",
+   "clima": {
+    "max": 30,
+    "min": 23,
+    "chuva": 5,
+    "txt": "Seco e ensolarado"
+   },
+   "agenda": [
+    {
+     "h": "Dia todo",
+     "t": "Livre",
+     "d": "Sem guia e sem motorista."
+    }
+   ],
+   "dicas": [
+    "O pôr do sol na ilha é sobre o mar, do lado oeste: um dos mais bonitos do país."
+   ],
+   "frase": {
+    "orig": "Xin chào",
+    "pt": "Olá"
+   },
+   "curio": "O molho de peixe de Phu Quoc tem denominação de origem, como um vinho.",
+   "lembretes": [],
+   "levar": [
+    "Roupa de banho",
+    "Protetor solar"
+   ],
+   "geo": [
+    10.22,
+    103.96
+   ]
+  },
+  {
+   "data": "2027-01-12",
+   "pais": "vn",
+   "cidade": "Phu Quoc",
+   "titulo": "Dia livre na praia",
+   "modelo": "estrela",
+   "livre": true,
+   "hotel": "L'Azure Resort and Spa",
+   "refeicoes": "B",
+   "clima": {
+    "max": 30,
+    "min": 23,
+    "chuva": 5,
+    "txt": "Seco e ensolarado"
+   },
+   "agenda": [
+    {
+     "h": "Dia todo",
+     "t": "Livre",
+     "d": "Sem guia e sem motorista."
+    }
+   ],
+   "dicas": [
+    "Estrelas-do-mar na praia: olhe, fotografe, mas não tire da água."
+   ],
+   "frase": {
+    "orig": "Cảm ơn nhiều",
+    "pt": "Muito obrigado"
+   },
+   "curio": "A ilha tem uma das pérolas cultivadas mais conhecidas do Vietnã.",
+   "lembretes": [],
+   "levar": [
+    "Roupa de banho",
+    "Protetor solar"
+   ],
+   "geo": [
+    10.22,
+    103.96
+   ]
+  },
+  {
+   "data": "2027-01-13",
+   "pais": "vn",
+   "cidade": "Phu Quoc → Hanói",
+   "titulo": "De volta a Hanói",
+   "modelo": "aviao",
+   "hotel": "Classy C Hanoi Hotel",
+   "refeicoes": "B",
+   "clima": {
+    "max": 19,
+    "min": 14,
+    "chuva": 30,
+    "txt": "Hanói fresca de novo"
+   },
+   "agenda": [
+    {
+     "h": "Manhã",
+     "t": "Últimas horas na ilha",
+     "d": "Tempo livre até o motorista buscar à tarde."
+    },
+    {
+     "h": "Tarde",
+     "t": "Voo Phu Quoc → Hanói",
+     "d": "Transfer até o hotel no centro."
+    }
+   ],
+   "dicas": [
+    "Saindo de 30°C para 19°C: deixe o casaco por cima na mala.",
+    "Confira o horário do check-out do resort (12h)."
+   ],
+   "frase": {
+    "orig": "Hẹn gặp lại",
+    "pt": "Até logo"
+   },
+   "curio": "Hanói tem inverno de verdade: em janeiro já fez menos de 10°C.",
+   "lembretes": [
+    "Voo doméstico Phu Quoc → Hanói",
+    "Check-out do resort até 12h"
+   ],
+   "levar": [
+    "Casaco",
+    "Documentos para o voo"
+   ],
+   "geo": [
+    21.03,
+    105.85
+   ]
+  },
+  {
+   "data": "2027-01-14",
+   "pais": "vn",
+   "cidade": "Hanói",
+   "titulo": "Dia livre e partida",
+   "modelo": "chapeu",
+   "livre": true,
+   "hotel": "Check-out até 12h",
+   "refeicoes": "B",
+   "clima": {
+    "max": 19,
+    "min": 14,
+    "chuva": 30,
+    "txt": "Fresco e nublado"
+   },
+   "agenda": [
+    {
+     "h": "Dia",
+     "t": "Livre",
+     "d": "Sem guia. Check-out até 12h."
+    },
+    {
+     "h": "20h",
+     "t": "Transfer para o aeroporto de Noi Bai",
+     "d": ""
+    },
+    {
+     "h": "00h25",
+     "t": "Voo EK395",
+     "d": "Começo da volta para casa, na madrugada do dia 15."
+    }
+   ],
+   "dicas": [
+    "Peça ao hotel para guardar as malas depois do check-out.",
+    "Sobrou dong? Troque antes de sair, fora do Vietnã quase ninguém aceita."
+   ],
+   "frase": {
+    "orig": "Tạm biệt Việt Nam",
+    "pt": "Adeus, Vietnã"
+   },
+   "curio": "O chapéu cônico (nón lá) é feito de folhas de palmeira costuradas sobre 16 aros de bambu.",
+   "lembretes": [
+    "Check-out até 12h",
+    "Transfer para o aeroporto às 20h"
+   ],
+   "levar": [
+    "Passaporte",
+    "Malas fechadas",
+    "Gorjeta do guia e motorista"
+   ],
+   "geo": [
+    21.03,
+    105.85
+   ]
+  }
+ ],
+ "hoteis": [
+  {
+   "cidade": "Dubai",
+   "nome": "A definir",
+   "noites": "27/12 – 01/01",
+   "url": ""
+  },
+  {
+   "cidade": "Hanói",
+   "nome": "Classy C Hanoi Hotel",
+   "noites": "02–03/01 e 13/01",
+   "url": "https://classychotel.com/"
+  },
+  {
+   "cidade": "Baía de Lan Ha",
+   "nome": "La Casta Regal Cruise",
+   "noites": "04/01",
+   "url": "https://lacastacruise.com/"
+  },
+  {
+   "cidade": "Hoi An",
+   "nome": "Hoi An Central Boutique",
+   "noites": "05–06/01",
+   "url": "https://www.hoiancentral.com/vi"
+  },
+  {
+   "cidade": "Ho Chi Minh",
+   "nome": "Northern Charm Hotel",
+   "noites": "07–09/01",
+   "url": "http://www.northerncharmhotel.com.vn/"
+  },
+  {
+   "cidade": "Phu Quoc",
+   "nome": "L'Azure Resort and Spa",
+   "noites": "10–12/01",
+   "url": "https://lazureresort.com/"
+  }
+ ],
+ "voos": [
+  {
+   "data": "27/12",
+   "rota": "Guarulhos → Dubai",
+   "info": "01h30"
+  },
+  {
+   "data": "02/01",
+   "rota": "Dubai → Hanói",
+   "info": "EK0394 · chega 12h40"
+  },
+  {
+   "data": "05/01",
+   "rota": "Hanói → Da Nang",
+   "info": "1h15"
+  },
+  {
+   "data": "07/01",
+   "rota": "Da Nang → Ho Chi Minh",
+   "info": "1h15"
+  },
+  {
+   "data": "10/01",
+   "rota": "Ho Chi Minh → Phu Quoc",
+   "info": "55 min"
+  },
+  {
+   "data": "13/01",
+   "rota": "Phu Quoc → Hanói",
+   "info": "à tarde"
+  },
+  {
+   "data": "15/01",
+   "rota": "Hanói → casa",
+   "info": "EK395 · 00h25"
+  }
+ ]
+}
